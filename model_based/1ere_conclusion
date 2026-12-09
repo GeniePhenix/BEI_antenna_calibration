@@ -1,0 +1,6 @@
+La méthode SGD fonctionne très bien pour un SNR supérieur 20 dB et un nombre d'échantillons importants (1024).
+
+Cependant lorsque l'on essaie de résoudre le problème avec un SNR < 20dB, la solution diverge fortement.
+Cela est du au gradient stochastique qui est fortement sensible au bruit. 
+
+Idée : chercher des méthodes de régularisation pour améliorer la solution à bas SNR.
